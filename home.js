@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Protect route: redirect to login if user isn't logged in
   if (!loggedInUser) {
-    window.location.href = 'login.html';
+    window.location.href = 'index.html';
     return;
   }
 
@@ -15,6 +15,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Handle Logout
   logoutBtn.addEventListener('click', () => {
     localStorage.removeItem('portal_logged_in_user');
-    window.location.href = 'login.html';
+    window.location.href = 'index.html';
   });
 });
